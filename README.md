@@ -21,10 +21,15 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-11-27](recaps/2026-11-27.md)
+Latest recap: [2026-11-28](recaps/2026-11-28.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-11-28 | College Football | Oklahoma Sooners | 20 points | OU 34, MIZ 31 |
+| 2026-11-28 | College Football | Penn State Nittany Lions | 20 points | PSU 27, MD 26 |
+| 2026-11-28 | Men's College Basketball | Fordham Rams | 15 points | FOR 63, HARV 60 |
+| 2026-11-28 | Men's College Basketball | Cal State Fullerton Titans | 17 points | CSUF 102, WEB 92 |
+| 2026-11-28 | Men's College Basketball | Princeton Tigers | 20 points | PRIN 77, STMN 76 |
 | 2026-11-27 | NBA | Dallas Mavericks | 21 points | DAL 113, PHX 109 |
 | 2026-11-27 | NBA | San Antonio Spurs | 20 points | SA 99, LAL 96 |
 | 2026-11-27 | College Football | Temple Owls | 17 points | TEM 35, MEM 31 |
@@ -35,11 +40,6 @@ Latest recap: [2026-11-27](recaps/2026-11-27.md)
 | 2026-11-25 | Men's College Basketball | St. Bonaventure Bonnies | 16 points | SBU 71, BEL 68 |
 | 2026-11-24 | Men's College Basketball | Colorado Buffaloes | 20 points | COLO 70, STAN 65 |
 | 2026-11-24 | Men's College Basketball | Ole Miss Rebels | 18 points | MISS 73, BYU 63 |
-| 2026-11-23 | Men's College Basketball | BYU Cougars | 15 points | BYU 83, WASH 77 |
-| 2026-11-22 | Men's College Basketball | Troy Trojans | 18 points | TROY 78, NICH 77 |
-| 2026-11-22 | Men's College Basketball | Southern Miss Golden Eagles | 22 points | USM 99, VAL 89 |
-| 2026-11-22 | NHL | St. Louis Blues | 3 goals | STL 5, EDM 4 |
-| 2026-11-21 | College Football | Oklahoma State Cowboys | 17 points | OKST 30, ASU 27 |
 <!-- recent:end -->
 
 ## Run locally
