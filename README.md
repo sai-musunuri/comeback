@@ -21,10 +21,12 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-11-28](recaps/2026-11-28.md)
+Latest recap: [2026-11-29](recaps/2026-11-29.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-11-29 | NFL | Houston Texans | 14 points | HOU 26, BAL 23 |
+| 2026-11-29 | NFL | San Francisco 49ers | 14 points | SF 20, SEA 17 |
 | 2026-11-28 | College Football | Oklahoma Sooners | 20 points | OU 34, MIZ 31 |
 | 2026-11-28 | College Football | Penn State Nittany Lions | 20 points | PSU 27, MD 26 |
 | 2026-11-28 | Men's College Basketball | Fordham Rams | 15 points | FOR 63, HARV 60 |
@@ -38,8 +40,6 @@ Latest recap: [2026-11-28](recaps/2026-11-28.md)
 | 2026-11-27 | NHL | Colorado Avalanche | 3 goals | COL 4, MIN 3 |
 | 2026-11-26 | NFL | Philadelphia Eagles | 21 points | PHI 39, DAL 38 |
 | 2026-11-25 | Men's College Basketball | St. Bonaventure Bonnies | 16 points | SBU 71, BEL 68 |
-| 2026-11-24 | Men's College Basketball | Colorado Buffaloes | 20 points | COLO 70, STAN 65 |
-| 2026-11-24 | Men's College Basketball | Ole Miss Rebels | 18 points | MISS 73, BYU 63 |
 <!-- recent:end -->
 
 ## Run locally
