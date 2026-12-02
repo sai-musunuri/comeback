@@ -21,10 +21,12 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-11-30](recaps/2026-11-30.md)
+Latest recap: [2026-12-01](recaps/2026-12-01.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-01 | NBA | Utah Jazz | 21 points | UTAH 114, GS 110 |
+| 2026-12-01 | Men's College Basketball | Western Kentucky Hilltoppers | 17 points | WKU 74, BEL 62 |
 | 2026-11-30 | NBA | Oklahoma City Thunder | 20 points | OKC 109, BKN 101 |
 | 2026-11-29 | NFL | Houston Texans | 14 points | HOU 26, BAL 23 |
 | 2026-11-29 | NFL | San Francisco 49ers | 14 points | SF 20, SEA 17 |
@@ -38,8 +40,6 @@ Latest recap: [2026-11-30](recaps/2026-11-30.md)
 | 2026-11-27 | College Football | Temple Owls | 17 points | TEM 35, MEM 31 |
 | 2026-11-27 | Men's College Basketball | Merrimack Warriors | 18 points | MRMK 75, UVM 57 |
 | 2026-11-27 | Men's College Basketball | Penn State Nittany Lions | 16 points | PSU 68, MSST 63 |
-| 2026-11-27 | NHL | Colorado Avalanche | 3 goals | COL 4, MIN 3 |
-| 2026-11-26 | NFL | Philadelphia Eagles | 21 points | PHI 39, DAL 38 |
 <!-- recent:end -->
 
 ## Run locally
