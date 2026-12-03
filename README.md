@@ -21,10 +21,15 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-01](recaps/2026-12-01.md)
+Latest recap: [2026-12-02](recaps/2026-12-02.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-02 | NBA | Minnesota Timberwolves | 24 points | MIN 124, LAC 122 |
+| 2026-12-02 | Men's College Basketball | Kentucky Wildcats | 15 points | UK 76, UVA 73 |
+| 2026-12-02 | Men's College Basketball | UNC Asheville Bulldogs | 17 points | UNCA 75, LIP 60 |
+| 2026-12-02 | Men's College Basketball | UIC Flames | 16 points | UIC 79, VAL 70 |
+| 2026-12-02 | Men's College Basketball | Winthrop Eagles | 20 points | WIN 81, SCST 80 |
 | 2026-12-01 | NBA | Utah Jazz | 21 points | UTAH 114, GS 110 |
 | 2026-12-01 | Men's College Basketball | Western Kentucky Hilltoppers | 17 points | WKU 74, BEL 62 |
 | 2026-11-30 | NBA | Oklahoma City Thunder | 20 points | OKC 109, BKN 101 |
@@ -35,11 +40,6 @@ Latest recap: [2026-12-01](recaps/2026-12-01.md)
 | 2026-11-28 | Men's College Basketball | Fordham Rams | 15 points | FOR 63, HARV 60 |
 | 2026-11-28 | Men's College Basketball | Cal State Fullerton Titans | 17 points | CSUF 102, WEB 92 |
 | 2026-11-28 | Men's College Basketball | Princeton Tigers | 20 points | PRIN 77, STMN 76 |
-| 2026-11-27 | NBA | Dallas Mavericks | 21 points | DAL 113, PHX 109 |
-| 2026-11-27 | NBA | San Antonio Spurs | 20 points | SA 99, LAL 96 |
-| 2026-11-27 | College Football | Temple Owls | 17 points | TEM 35, MEM 31 |
-| 2026-11-27 | Men's College Basketball | Merrimack Warriors | 18 points | MRMK 75, UVM 57 |
-| 2026-11-27 | Men's College Basketball | Penn State Nittany Lions | 16 points | PSU 68, MSST 63 |
 <!-- recent:end -->
 
 ## Run locally
