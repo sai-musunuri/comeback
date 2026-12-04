@@ -21,10 +21,12 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-02](recaps/2026-12-02.md)
+Latest recap: [2026-12-03](recaps/2026-12-03.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-03 | NBA | Portland Trail Blazers | 18 points | POR 118, UTAH 109 |
+| 2026-12-03 | Men's College Basketball | Northern Colorado Bears | 15 points | UNCO 76, IDHO 74 |
 | 2026-12-02 | NBA | Minnesota Timberwolves | 24 points | MIN 124, LAC 122 |
 | 2026-12-02 | Men's College Basketball | Kentucky Wildcats | 15 points | UK 76, UVA 73 |
 | 2026-12-02 | Men's College Basketball | UNC Asheville Bulldogs | 17 points | UNCA 75, LIP 60 |
@@ -38,8 +40,6 @@ Latest recap: [2026-12-02](recaps/2026-12-02.md)
 | 2026-11-28 | College Football | Oklahoma Sooners | 20 points | OU 34, MIZ 31 |
 | 2026-11-28 | College Football | Penn State Nittany Lions | 20 points | PSU 27, MD 26 |
 | 2026-11-28 | Men's College Basketball | Fordham Rams | 15 points | FOR 63, HARV 60 |
-| 2026-11-28 | Men's College Basketball | Cal State Fullerton Titans | 17 points | CSUF 102, WEB 92 |
-| 2026-11-28 | Men's College Basketball | Princeton Tigers | 20 points | PRIN 77, STMN 76 |
 <!-- recent:end -->
 
 ## Run locally
