@@ -21,10 +21,13 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-04](recaps/2026-12-04.md)
+Latest recap: [2026-12-05](recaps/2026-12-05.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-05 | Men's College Basketball | Tennessee Tech Golden Eagles | 17 points | TNTC 108, SAM 101 |
+| 2026-12-05 | Men's College Basketball | IU Indianapolis Jaguars | 15 points | IUIN 104, OAK 101 |
+| 2026-12-05 | Men's College Basketball | Oregon State Beavers | 17 points | ORST 99, USM 85 |
 | 2026-12-04 | College Football | Utah Utes | 19 points | UTAH 34, TTU 33 |
 | 2026-12-04 | Men's College Basketball | Rice Owls | 16 points | RICE 79, SHSU 71 |
 | 2026-12-03 | NBA | Portland Trail Blazers | 18 points | POR 118, UTAH 109 |
@@ -37,9 +40,6 @@ Latest recap: [2026-12-04](recaps/2026-12-04.md)
 | 2026-12-01 | NBA | Utah Jazz | 21 points | UTAH 114, GS 110 |
 | 2026-12-01 | Men's College Basketball | Western Kentucky Hilltoppers | 17 points | WKU 74, BEL 62 |
 | 2026-11-30 | NBA | Oklahoma City Thunder | 20 points | OKC 109, BKN 101 |
-| 2026-11-29 | NFL | Houston Texans | 14 points | HOU 26, BAL 23 |
-| 2026-11-29 | NFL | San Francisco 49ers | 14 points | SF 20, SEA 17 |
-| 2026-11-28 | College Football | Oklahoma Sooners | 20 points | OU 34, MIZ 31 |
 <!-- recent:end -->
 
 ## Run locally
