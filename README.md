@@ -21,10 +21,11 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-05](recaps/2026-12-05.md)
+Latest recap: [2026-12-06](recaps/2026-12-06.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-06 | NFL | Arizona Cardinals | 15 points | ARI 39, PHI 38 |
 | 2026-12-05 | Men's College Basketball | Tennessee Tech Golden Eagles | 17 points | TNTC 108, SAM 101 |
 | 2026-12-05 | Men's College Basketball | IU Indianapolis Jaguars | 15 points | IUIN 104, OAK 101 |
 | 2026-12-05 | Men's College Basketball | Oregon State Beavers | 17 points | ORST 99, USM 85 |
@@ -39,7 +40,6 @@ Latest recap: [2026-12-05](recaps/2026-12-05.md)
 | 2026-12-02 | Men's College Basketball | Winthrop Eagles | 20 points | WIN 81, SCST 80 |
 | 2026-12-01 | NBA | Utah Jazz | 21 points | UTAH 114, GS 110 |
 | 2026-12-01 | Men's College Basketball | Western Kentucky Hilltoppers | 17 points | WKU 74, BEL 62 |
-| 2026-11-30 | NBA | Oklahoma City Thunder | 20 points | OKC 109, BKN 101 |
 <!-- recent:end -->
 
 ## Run locally
