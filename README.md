@@ -21,10 +21,11 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-09](recaps/2026-12-09.md)
+Latest recap: [2026-12-10](recaps/2026-12-10.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-10 | NBA | Utah Jazz | 18 points | UTAH 120, LAL 119 |
 | 2026-12-08 | NHL | San Jose Sharks | 3 goals | SJ 5, SEA 4 |
 | 2026-12-06 | NFL | Arizona Cardinals | 15 points | ARI 39, PHI 38 |
 | 2026-12-05 | Men's College Basketball | Tennessee Tech Golden Eagles | 17 points | TNTC 108, SAM 101 |
@@ -39,7 +40,6 @@ Latest recap: [2026-12-09](recaps/2026-12-09.md)
 | 2026-12-02 | Men's College Basketball | UNC Asheville Bulldogs | 17 points | UNCA 75, LIP 60 |
 | 2026-12-02 | Men's College Basketball | UIC Flames | 16 points | UIC 79, VAL 70 |
 | 2026-12-02 | Men's College Basketball | Winthrop Eagles | 20 points | WIN 81, SCST 80 |
-| 2026-12-01 | NBA | Utah Jazz | 21 points | UTAH 114, GS 110 |
 <!-- recent:end -->
 
 ## Run locally
