@@ -48,3 +48,8 @@ date,league,event_id,winner,loser,deficit,unit,final
 2026-12-06,nfl,401873104,Arizona Cardinals,Philadelphia Eagles,15,points,"ARI 39, PHI 38"
 2026-12-08,nhl,401892890,San Jose Sharks,Seattle Kraken,3,goals,"SJ 5, SEA 4"
 2026-12-10,nba,401937115,Utah Jazz,Los Angeles Lakers,18,points,"UTAH 120, LAL 119"
+2026-12-12,nba,401910091,Charlotte Hornets,Washington Wizards,23,points,"CHA 96, WSH 90"
+2026-12-12,ncaam,401909559,George Washington Revolutionaries,Boston College Eagles,15,points,"GW 77, BC 74"
+2026-12-12,ncaam,401921014,Southeast Missouri State Redhawks,Kansas City Roos,17,points,"SEMO 67, KC 66"
+2026-12-12,ncaam,401921690,Nebraska Cornhuskers,Missouri Tigers,17,points,"NEB 83, MIZ 75"
+2026-12-12,ncaam,401925860,Temple Owls,St. Bonaventure Bonnies,15,points,"TEM 72, SBU 68"

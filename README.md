@@ -21,10 +21,15 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-11](recaps/2026-12-11.md)
+Latest recap: [2026-12-12](recaps/2026-12-12.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-12 | NBA | Charlotte Hornets | 23 points | CHA 96, WSH 90 |
+| 2026-12-12 | Men's College Basketball | George Washington Revolutionaries | 15 points | GW 77, BC 74 |
+| 2026-12-12 | Men's College Basketball | Southeast Missouri State Redhawks | 17 points | SEMO 67, KC 66 |
+| 2026-12-12 | Men's College Basketball | Nebraska Cornhuskers | 17 points | NEB 83, MIZ 75 |
+| 2026-12-12 | Men's College Basketball | Temple Owls | 15 points | TEM 72, SBU 68 |
 | 2026-12-10 | NBA | Utah Jazz | 18 points | UTAH 120, LAL 119 |
 | 2026-12-08 | NHL | San Jose Sharks | 3 goals | SJ 5, SEA 4 |
 | 2026-12-06 | NFL | Arizona Cardinals | 15 points | ARI 39, PHI 38 |
@@ -35,11 +40,6 @@ Latest recap: [2026-12-11](recaps/2026-12-11.md)
 | 2026-12-04 | Men's College Basketball | Rice Owls | 16 points | RICE 79, SHSU 71 |
 | 2026-12-03 | NBA | Portland Trail Blazers | 18 points | POR 118, UTAH 109 |
 | 2026-12-03 | Men's College Basketball | Northern Colorado Bears | 15 points | UNCO 76, IDHO 74 |
-| 2026-12-02 | NBA | Minnesota Timberwolves | 24 points | MIN 124, LAC 122 |
-| 2026-12-02 | Men's College Basketball | Kentucky Wildcats | 15 points | UK 76, UVA 73 |
-| 2026-12-02 | Men's College Basketball | UNC Asheville Bulldogs | 17 points | UNCA 75, LIP 60 |
-| 2026-12-02 | Men's College Basketball | UIC Flames | 16 points | UIC 79, VAL 70 |
-| 2026-12-02 | Men's College Basketball | Winthrop Eagles | 20 points | WIN 81, SCST 80 |
 <!-- recent:end -->
 
 ## Run locally
