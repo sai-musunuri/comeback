@@ -21,10 +21,13 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-12](recaps/2026-12-12.md)
+Latest recap: [2026-12-13](recaps/2026-12-13.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-13 | NBA | San Antonio Spurs | 24 points | SA 111, LAC 106 |
+| 2026-12-13 | Men's College Basketball | Navy Midshipmen | 15 points | NAVY 76, UWF 73 |
+| 2026-12-13 | NFL | Buffalo Bills | 17 points | BUF 40, GB 37 |
 | 2026-12-12 | NBA | Charlotte Hornets | 23 points | CHA 96, WSH 90 |
 | 2026-12-12 | Men's College Basketball | George Washington Revolutionaries | 15 points | GW 77, BC 74 |
 | 2026-12-12 | Men's College Basketball | Southeast Missouri State Redhawks | 17 points | SEMO 67, KC 66 |
@@ -37,9 +40,6 @@ Latest recap: [2026-12-12](recaps/2026-12-12.md)
 | 2026-12-05 | Men's College Basketball | IU Indianapolis Jaguars | 15 points | IUIN 104, OAK 101 |
 | 2026-12-05 | Men's College Basketball | Oregon State Beavers | 17 points | ORST 99, USM 85 |
 | 2026-12-04 | College Football | Utah Utes | 19 points | UTAH 34, TTU 33 |
-| 2026-12-04 | Men's College Basketball | Rice Owls | 16 points | RICE 79, SHSU 71 |
-| 2026-12-03 | NBA | Portland Trail Blazers | 18 points | POR 118, UTAH 109 |
-| 2026-12-03 | Men's College Basketball | Northern Colorado Bears | 15 points | UNCO 76, IDHO 74 |
 <!-- recent:end -->
 
 ## Run locally
