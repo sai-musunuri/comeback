@@ -21,7 +21,7 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-13](recaps/2026-12-13.md)
+Latest recap: [2026-12-14](recaps/2026-12-14.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
