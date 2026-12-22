@@ -21,10 +21,12 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-20](recaps/2026-12-20.md)
+Latest recap: [2026-12-21](recaps/2026-12-21.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-21 | Men's College Basketball | West Georgia Wolves | 17 points | WGA 98, QUC 92 |
+| 2026-12-21 | Men's College Basketball | Northern Iowa Panthers | 18 points | UNI 69, BRAD 66 |
 | 2026-12-19 | Men's College Basketball | Central Arkansas Bears | 16 points | CARK 96, ORU 93 |
 | 2026-12-19 | Men's College Basketball | Drexel Dragons | 15 points | DREX 74, UALB 69 |
 | 2026-12-19 | NFL | Buffalo Bills | 14 points | BUF 34, CHI 28 |
@@ -38,8 +40,6 @@ Latest recap: [2026-12-20](recaps/2026-12-20.md)
 | 2026-12-12 | Men's College Basketball | Southeast Missouri State Redhawks | 17 points | SEMO 67, KC 66 |
 | 2026-12-12 | Men's College Basketball | Nebraska Cornhuskers | 17 points | NEB 83, MIZ 75 |
 | 2026-12-12 | Men's College Basketball | Temple Owls | 15 points | TEM 72, SBU 68 |
-| 2026-12-10 | NBA | Utah Jazz | 18 points | UTAH 120, LAL 119 |
-| 2026-12-08 | NHL | San Jose Sharks | 3 goals | SJ 5, SEA 4 |
 <!-- recent:end -->
 
 ## Run locally
