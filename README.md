@@ -21,10 +21,11 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-26](recaps/2026-12-26.md)
+Latest recap: [2026-12-27](recaps/2026-12-27.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-27 | NBA | Charlotte Hornets | 22 points | CHA 129, MIA 123 |
 | 2026-12-23 | NBA | Indiana Pacers | 19 points | IND 111, PHX 82 |
 | 2026-12-21 | Men's College Basketball | West Georgia Wolves | 17 points | WGA 98, QUC 92 |
 | 2026-12-21 | Men's College Basketball | Northern Iowa Panthers | 18 points | UNI 69, BRAD 66 |
@@ -39,7 +40,6 @@ Latest recap: [2026-12-26](recaps/2026-12-26.md)
 | 2026-12-12 | NBA | Charlotte Hornets | 23 points | CHA 96, WSH 90 |
 | 2026-12-12 | Men's College Basketball | George Washington Revolutionaries | 15 points | GW 77, BC 74 |
 | 2026-12-12 | Men's College Basketball | Southeast Missouri State Redhawks | 17 points | SEMO 67, KC 66 |
-| 2026-12-12 | Men's College Basketball | Nebraska Cornhuskers | 17 points | NEB 83, MIZ 75 |
 <!-- recent:end -->
 
 ## Run locally
