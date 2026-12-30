@@ -21,10 +21,13 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-28](recaps/2026-12-28.md)
+Latest recap: [2026-12-29](recaps/2026-12-29.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-29 | NBA | Indiana Pacers | 23 points | IND 120, LAC 118 |
+| 2026-12-29 | Men's College Basketball | Mount St. Mary's Mountaineers | 17 points | MSM 71, MRST 66 |
+| 2026-12-29 | NHL | Nashville Predators | 3 goals | NSH 5, TB 4 |
 | 2026-12-27 | NBA | Charlotte Hornets | 22 points | CHA 129, MIA 123 |
 | 2026-12-23 | NBA | Indiana Pacers | 19 points | IND 111, PHX 82 |
 | 2026-12-21 | Men's College Basketball | West Georgia Wolves | 17 points | WGA 98, QUC 92 |
@@ -37,9 +40,6 @@ Latest recap: [2026-12-28](recaps/2026-12-28.md)
 | 2026-12-13 | NBA | San Antonio Spurs | 24 points | SA 111, LAC 106 |
 | 2026-12-13 | Men's College Basketball | Navy Midshipmen | 15 points | NAVY 76, UWF 73 |
 | 2026-12-13 | NFL | Buffalo Bills | 17 points | BUF 40, GB 37 |
-| 2026-12-12 | NBA | Charlotte Hornets | 23 points | CHA 96, WSH 90 |
-| 2026-12-12 | Men's College Basketball | George Washington Revolutionaries | 15 points | GW 77, BC 74 |
-| 2026-12-12 | Men's College Basketball | Southeast Missouri State Redhawks | 17 points | SEMO 67, KC 66 |
 <!-- recent:end -->
 
 ## Run locally
