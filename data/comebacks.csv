@@ -68,3 +68,6 @@ date,league,event_id,winner,loser,deficit,unit,final
 2026-12-29,nba,401910213,Indiana Pacers,LA Clippers,23,points,"IND 120, LAC 118"
 2026-12-29,ncaam,401920929,Mount St. Mary's Mountaineers,Marist Red Foxes,17,points,"MSM 71, MRST 66"
 2026-12-29,nhl,401893021,Nashville Predators,Tampa Bay Lightning,3,goals,"NSH 5, TB 4"
+2026-12-30,ncaam,401911067,Akron Zips,Massachusetts Minutemen,15,points,"AKR 81, MASS 70"
+2026-12-30,ncaam,401919214,Oakland Golden Grizzlies,Green Bay Phoenix,18,points,"OAK 72, GB 57"
+2026-12-30,ncaam,401925644,William Carey Crusaders,Alabama A&M Bulldogs,17,points,"WILC 78, AAMU 75"

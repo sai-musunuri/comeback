@@ -21,10 +21,13 @@ Comeback finds the games worth watching: the ones where a team climbs out of a b
 ## Recent comebacks
 
 <!-- recent:start -->
-Latest recap: [2026-12-29](recaps/2026-12-29.md)
+Latest recap: [2026-12-30](recaps/2026-12-30.md)
 
 | Date | League | Winner | Deficit erased | Final |
 |---|---|---|---|---|
+| 2026-12-30 | Men's College Basketball | Akron Zips | 15 points | AKR 81, MASS 70 |
+| 2026-12-30 | Men's College Basketball | Oakland Golden Grizzlies | 18 points | OAK 72, GB 57 |
+| 2026-12-30 | Men's College Basketball | William Carey Crusaders | 17 points | WILC 78, AAMU 75 |
 | 2026-12-29 | NBA | Indiana Pacers | 23 points | IND 120, LAC 118 |
 | 2026-12-29 | Men's College Basketball | Mount St. Mary's Mountaineers | 17 points | MSM 71, MRST 66 |
 | 2026-12-29 | NHL | Nashville Predators | 3 goals | NSH 5, TB 4 |
@@ -37,9 +40,6 @@ Latest recap: [2026-12-29](recaps/2026-12-29.md)
 | 2026-12-19 | NFL | Buffalo Bills | 14 points | BUF 34, CHI 28 |
 | 2026-12-17 | NBA | Atlanta Hawks | 19 points | ATL 122, DEN 115 |
 | 2026-12-15 | Men's College Basketball | Dayton Flyers | 17 points | DAY 67, RGV 55 |
-| 2026-12-13 | NBA | San Antonio Spurs | 24 points | SA 111, LAC 106 |
-| 2026-12-13 | Men's College Basketball | Navy Midshipmen | 15 points | NAVY 76, UWF 73 |
-| 2026-12-13 | NFL | Buffalo Bills | 17 points | BUF 40, GB 37 |
 <!-- recent:end -->
 
 ## Run locally
